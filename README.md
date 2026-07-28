@@ -21,6 +21,10 @@ Cron vs. systemd-Timer, Cloud-LLM vs. lokales Ollama) und geht den Code über
 
 👉 Mehr Infos und die vollständige Anleitung: [watch-and-alert.de](https://watch-and-alert.de)
 
+Tiefer gehende Artikel zu einzelnen Problemen (RSS-Dedup mit SQLite,
+Google-News-Filterung per LLM, Cron vs. systemd-Timer) gibt es im
+[Blog](blog/README.md).
+
 ## ✨ Features
 
 - 🔄 **Datenbeschaffung** — RSS-Feeds und Google News RSS, mit Timeout,
