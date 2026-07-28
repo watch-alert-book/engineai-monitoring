@@ -210,3 +210,4 @@ begleitenden Code, nicht den Buchtext selbst.
 - 📂 Dieses Repository: https://github.com/watch-alert-book/engineai-monitoring
 - 🐛 Issues: https://github.com/watch-alert-book/engineai-monitoring/issues
 - 👤 Autor: Stephan Paul
+- 🌐 Begleitwebseite zum Buch: [watch-and-alert.de](https://watch-and-alert.de)
