@@ -1,5 +1,7 @@
 # EngineAI Monitoring
 
+> 📘 This repository accompanies the book **Watch & Alert**. Get the full step-by-step guide here: [watch-and-alert.de](https://watch-and-alert.de)
+
 **Watch & Alert** — Automatisierte Nachrichten- und Marktüberwachung mit Python.
 Referenzprojekt von Stephan Paul.
 
@@ -16,6 +18,12 @@ Dieses Repository ist das vollständige, lauffähige Referenzprojekt zum Buch
 Architekturentscheidung, vergleicht Alternativen (SQLite vs. PostgreSQL,
 Cron vs. systemd-Timer, Cloud-LLM vs. lokales Ollama) und geht den Code über
 15 Kapitel hinweg durch. Dieses Repo ist der Code, das Buch ist das Handbuch.
+
+👉 Mehr Infos und die vollständige Anleitung: [watch-and-alert.de](https://watch-and-alert.de)
+
+Tiefer gehende Artikel zu einzelnen Problemen (RSS-Dedup mit SQLite,
+Google-News-Filterung per LLM, Cron vs. systemd-Timer) gibt es im
+[Blog](blog/README.md).
 
 ## ✨ Features
 
@@ -202,3 +210,4 @@ begleitenden Code, nicht den Buchtext selbst.
 - 📂 Dieses Repository: https://github.com/watch-alert-book/engineai-monitoring
 - 🐛 Issues: https://github.com/watch-alert-book/engineai-monitoring/issues
 - 👤 Autor: Stephan Paul
+- 🌐 Begleitwebseite zum Buch: [watch-and-alert.de](https://watch-and-alert.de)
